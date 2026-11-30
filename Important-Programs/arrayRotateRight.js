@@ -1,3 +1,5 @@
+/*
+
 function rotateRight(arr) {
 
 let last = arr[arr.length - 1];
@@ -16,3 +18,25 @@ const arr = [1, 2, 3, 4, 5];
 
 rotateRight(arr);
 console.log(arr);
+
+*/
+
+
+function RightRotateArray(arr, n) {
+
+    if (arr.length === 0) {
+
+        return arr
+    }
+
+    n = n % arr.length;
+    return arr.slice(-n).concat(arr.slice(0, -n));
+
+}
+
+let arr = [10, 20, 30, 40, 50]
+let n = 3;
+let output = RightRotateArray(arr, n)
+console.log("Input :" + arr)
+console.log("Rotate right by:" + n)
+console.log("output :" + output)
